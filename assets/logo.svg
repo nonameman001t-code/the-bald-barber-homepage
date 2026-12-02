@@ -1,17 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
   <title id="title">The Bald Barber</title>
-  <desc id="desc">A modern barber emblem with a bald head, beard and crossed barber tools in pink, warm brown and cream.</desc>
-  <circle cx="200" cy="200" r="190" fill="#171311" stroke="#d98e9c" stroke-width="5"/>
-  <circle cx="200" cy="200" r="176" fill="none" stroke="#79523d" stroke-width="2"/>
-  <path d="M91 96 Q200 25 309 96" fill="none" stroke="#d98e9c" stroke-width="2"/>
-  <text x="200" y="72" text-anchor="middle" fill="#f5f0e9" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="3">THE BALD BARBER</text>
-  <path d="M137 165c0-49 27-78 63-78s63 29 63 78c0 25-8 43-18 55l-5 30c-6 28-23 42-40 42s-34-14-40-42l-5-30c-10-12-18-30-18-55z" fill="#e9b18d" stroke="#f5f0e9" stroke-width="4"/>
+  <desc id="desc">A circular black, purple and gold The Bald Barber emblem with crossed barber tools.</desc>
+  <circle cx="200" cy="200" r="190" fill="#171311" stroke="#3a1e55" stroke-width="9"/>
+  <circle cx="200" cy="200" r="176" fill="none" stroke="#c9a85c" stroke-width="3"/>
+  <circle cx="200" cy="200" r="166" fill="none" stroke="#d98e9c" stroke-width="2"/>
+  <text x="200" y="73" text-anchor="middle" fill="#f5f0e9" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="1">THE BALD BARBER</text>
+  <path d="M137 165c0-49 27-78 63-78s63 29 63 78c0 25-8 43-18 55l-5 30c-6 28-23 42-40 42s-34-14-40-42l-5-30c-10-12-18-30-18-55z" fill="#f5f0e9" stroke="#d98e9c" stroke-width="3"/>
   <path d="M139 163c5-48 24-64 61-64s56 16 61 64c-14-11-25-14-37-11-17 5-30 5-47 0-13-3-24 0-38 11z" fill="#f5f0e9"/>
   <path d="M153 190q17-13 34 0m26 0q17-13 34 0" fill="none" stroke="#171311" stroke-width="7" stroke-linecap="round"/>
   <path d="M190 211q10 8 20 0m-37 18q27 21 54 0l-7 33q-20 21-40 0z" fill="#171311"/>
-  <path d="M102 283l92-61m-82 76l92-61m-102-5l11 15m74-56l13 17" fill="none" stroke="#d98e9c" stroke-width="7" stroke-linecap="round"/>
-  <path d="M298 283l-92-61m82 76l-92-61m102-5l-11 15m-74-56l-13 17" fill="none" stroke="#f5f0e9" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="104" cy="289" r="13" fill="none" stroke="#d98e9c" stroke-width="5"/><circle cx="296" cy="289" r="13" fill="none" stroke="#f5f0e9" stroke-width="5"/>
-  <path d="M88 324 Q200 371 312 324" fill="none" stroke="#79523d" stroke-width="3"/>
-  <text x="200" y="344" text-anchor="middle" fill="#d98e9c" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">PRECISION · CONFIDENCE</text>
+  <g fill="none" stroke="#d98e9c" stroke-width="7" stroke-linecap="round"><path d="M102 283l92-61m-82 76l92-61"/><circle cx="104" cy="289" r="13"/><circle cx="296" cy="289" r="13"/></g>
+  <g fill="none" stroke="#c9a85c" stroke-width="7" stroke-linecap="round"><path d="M298 283l-92-61m82 76l-92-61"/></g>
+  <path d="M88 324 Q200 371 312 324" fill="none" stroke="#3a1e55" stroke-width="4"/>
+  <text x="200" y="344" text-anchor="middle" fill="#c9a85c" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">PRECISION · CONFIDENCE · CONSISTENCY</text>
+  <text x="86" y="305" fill="#d98e9c" font-family="Arial,sans-serif" font-size="22" font-weight="700" transform="rotate(-49 86 305)">EST.</text>
+  <text x="314" y="305" fill="#c9a85c" font-family="Arial,sans-serif" font-size="22" font-weight="700" transform="rotate(49 314 305)">2026</text>
 </svg>
